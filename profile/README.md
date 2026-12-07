@@ -7,7 +7,7 @@
 <br/>
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=620&lines=Get+brand+deals+without+the+busywork.;AI+finds+brands+that+fit+your+content.;Pitches+sent+from+your+Gmail+automatically.;%2499%2Fmonth.+No+commissions.+Zero+drama.)](https://usesnippet.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=22&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=620&lines=Get+brand+deals+without+the+busywork.;AI+finds+brands+that+fit+your+content.;Pitches+sent+from+your+Gmail+automatically.;Starter+%249%2Fmonth%2C+paid+from+day+one.)](https://usesnippet.app)
 
 <br/>
 
@@ -26,7 +26,7 @@
 
 Most creators with 10K–1M followers spend **60% of their time on admin** — finding brands, writing cold emails, chasing replies, guessing what to charge. Traditional agencies charge 20%+ commissions and won't even take your call.
 
-Snippet is the 24/7 AI that handles all of it. **$99/month. No commissions. Set up in 5 minutes.**
+Snippet is the 24/7 AI that handles all of it. **Starter $9/month, paid from day one. No commissions. Set up in 5 minutes.**
 
 <br/>
 
@@ -45,9 +45,9 @@ Snippet is the 24/7 AI that handles all of it. **$99/month. No commissions. Set 
 
 <div align="center">
 
-[![Try free](https://img.shields.io/badge/Try%20free%20for%207%20days%20%E2%86%92-F59E0B?style=for-the-badge&logoColor=000)](https://usesnippet.app/login)
+[![Get started](https://img.shields.io/badge/Starter%20%249%2Fmonth%20%E2%86%92-F59E0B?style=for-the-badge&logoColor=000)](https://usesnippet.app)
 
-`7-day free trial · No credit card · Cancel anytime · Set up in 5 minutes`
+`Starter $9/month · Paid from day one · Cancel anytime · Set up in 5 minutes`
 
 </div>
 
